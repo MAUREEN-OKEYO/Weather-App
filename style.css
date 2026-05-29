@@ -1,0 +1,136 @@
+/* ── Light mode (default) ── */
+body {
+  background-color: #f0f4f8;
+  color: #222;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* ── Dark mode ── */
+body.dark {
+  background-color: #1a1a2e;
+  color: #eee;
+}
+
+/* ── Container ── */
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+/* ── Buttons ── */
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a90d9;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #357abd;
+}
+
+/* ── Weather card ── */
+#weatherCard {
+  background-color: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+body.dark #weatherCard {
+  background-color: #16213e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#location {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 4px;
+}
+
+#date {
+  color: gray;
+  font-size: 14px;
+  margin: 0 0 16px;
+}
+
+/* ── Weather icon ── */
+#weatherIcon {
+  font-size: 64px;
+  color: #4a90d9;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ── Temperature ── */
+#temperature {
+  font-size: 52px;
+  margin: 0;
+}
+
+#condition {
+  font-size: 16px;
+  color: gray;
+  margin: 4px 0 20px;
+  text-transform: capitalize;
+}
+
+/* ── Stats row ── */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat i {
+  font-size: 22px;
+  color: #4a90d9;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.stat p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.stat small {
+  font-size: 12px;
+  color: gray;
+}
+
+/* ── Loading / error ── */
+#loading, #error {
+  margin-top: 40px;
+  font-size: 16px;
+}
+
+/* ── Hidden class ── */
+.hidden {
+  display: none;
+}

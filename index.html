@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>Weather App</h1>
+      <button id="themeBtn">🌙 Dark</button>
+    </div>
+
+    <!-- Loading message -->
+    <div id="loading">
+      <p>Getting your location...</p>
+    </div>
+
+    <!-- Error message -->
+    <div id="error" class="hidden">
+      <p id="errorText">Something went wrong.</p>
+      <button onclick="getWeather()">Try Again</button>
+    </div>
+
+    <!-- Weather info -->
+    <div id="weatherCard" class="hidden">
+
+      <p id="location">—</p>
+      <p id="date">—</p>
+
+      <i id="weatherIcon" class="wi"></i>
+      <h2 id="temperature">—</h2>
+      <p id="condition">—</p>
+
+      <div class="stats">
+        <div class="stat">
+          <i class="wi wi-thermometer"></i>
+          <p id="feelsLike">—</p>
+          <small>Feels Like</small>
+        </div>
+        <div class="stat">
+          <i class="wi wi-humidity"></i>
+          <p id="humidity">—</p>
+          <small>Humidity</small>
+        </div>
+        <div class="stat">
+          <i class="wi wi-strong-wind"></i>
+          <p id="wind">—</p>
+          <small>Wind</small>
+        </div>
+      </div>
+
+      <button onclick="getWeather()">↻ Refresh</button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
